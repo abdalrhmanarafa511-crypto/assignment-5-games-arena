@@ -1,0 +1,524 @@
+* {
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "day-one";
+  src: url(../fonts/Days_One/DaysOne-Regular.ttf);
+}
+@font-face {
+  font-family: "chakra";
+  src: url(../fonts/Chakra_Petch/ChakraPetch-Medium.ttf);
+}
+
+body {
+  margin: 0;
+  font-family: Chakra, sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  font-family: day-one, sans-serif;
+}
+
+.h-323px {
+  height: 323px;
+}
+.col-lemon {
+  color: #cbfe1c;
+}
+.mybg-dark {
+  background-color: #0b0e13;
+}
+.w-33 {
+  width: 33.33%;
+}
+nav {
+  z-index: 1030;
+}
+html {
+  scroll-behavior: smooth;
+}
+section,
+header {
+  scroll-margin-top: 80px;
+}
+
+.my-nav {
+  background-color: #0b0e13;
+  border-bottom: 1px solid #1e2939;
+  padding: 1rem 0;
+}
+.my-nav .navbar-brand {
+  color: #cbfe1c;
+  font-family: day-one, sans-serif;
+  font-size: 1.4rem;
+}
+.my-nav .nav-link {
+  color: #fff;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.my-nav .nav-link:hover {
+  color: #cbfe1c;
+}
+.my-nav .nav-link.active {
+  color: #cbfe1c;
+}
+.my-nav .nav-actions i {
+  color: #fff;
+  transition: color 0.2s;
+}
+.my-nav .nav-actions i:hover {
+  color: #cbfe1c;
+}
+.btn-signin {
+  background-color: #cbfe1c;
+  color: #000;
+  border: 2px solid #cbfe1c;
+  border-radius: 10px;
+  padding: 8px 20px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.btn-signin:hover {
+  background-color: transparent;
+  color: #cbfe1c;
+}
+.header {
+  background-image: url(../images/hero-bg.jpg);
+  background-attachment: fixed;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+}
+.header .header-card .leair-h1 {
+  font-size: 3.75rem;
+  font-weight: 700;
+}
+
+.header .header-card .leair-p {
+  color: #afb1b6;
+  line-height: 1.5;
+}
+
+.header .leair {
+  background-color: rgba(0, 0, 0, 0.868);
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.header .leair .my-card-img img {
+  height: 25.25rem;
+  border: 0.25rem solid #cbfe1c;
+  border-radius: 1.875rem;
+}
+
+.header .leair .leair-butten .btn-1 {
+  border: none;
+  background-color: #cbfe1c;
+  border-radius: 0.9375rem;
+  padding: 1.25rem 1.875rem;
+  font-family: chakra, sans-serif;
+  font-weight: 700;
+}
+.header .leair .leair-butten .btn-2 {
+  border: 0.1875rem solid #cbfe1c;
+  background-color: inherit;
+  color: #cbfe1c;
+  border-radius: 0.9375rem;
+  padding: 1.25rem 1.875rem;
+  font-family: chakra, sans-serif;
+  font-weight: 700;
+}
+.header .leair .leair-butten .btn-2:hover {
+  color: #000;
+  background-color: #cbfe1c;
+}
+.card-bto-img {
+  width: 30%;
+
+  padding: 20px;
+  bottom: -20px;
+  left: 0;
+  border: 0.0625rem solid #364153;
+  background-color: #0b0e13;
+  color: #fff;
+  border-radius: 10px;
+}
+.header .leair .card-bto-img .active {
+  color: #666d77;
+  font-size: 12px;
+}
+
+.our-latest {
+  background-color: #0b0e13;
+}
+
+.our-latest .head-our-latest .col-lemon {
+  width: fit-content;
+}
+.our-latest .head-our-latest .col-lemon::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #cbfe1c, #0b0e13);
+  position: absolute;
+  top: 35%;
+  transform: translateY(50%);
+
+  right: 38%;
+}
+
+.our-latest .head-our-latest .col-lemon::before {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to left, #cbfe1c, #0b0e13);
+  position: absolute;
+  top: 35%;
+  transform: translateY(50%);
+
+  left: 38%;
+}
+
+.our-latest .my-carousel .carousel-inner .my-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid transparent;
+}
+
+.our-latest .my-carousel .carousel-inner .my-card img {
+  width: 100%;
+  display: block;
+  transition: all 0.2s;
+}
+.our-latest .my-carousel .carousel-inner .my-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #c9fe1c73 0 25%, #c9fe1c00 40% 100%);
+  opacity: 0;
+  transition: all 0.3s;
+}
+
+.our-latest .span,
+.our-latest .my-card h3 {
+  position: absolute;
+
+  z-index: 2;
+  transform: translatey(200%);
+  transition: all 0.2s;
+}
+
+.our-latest .my-carousel .carousel-inner .span {
+  z-index: 2;
+  top: 20px;
+  left: 0;
+  transform: translatey(-200%);
+  margin-inline-start: 5px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+.our-latest .my-carousel .carousel-inner .span span {
+  border-radius: 10px;
+  padding: 5px;
+  background-color: #2d491d;
+  color: #fff;
+  font-size: 12px;
+  transition: all 0.9s;
+}
+
+.our-latest .my-carousel .carousel-inner .my-card h3 {
+  bottom: 15px;
+  left: 15px;
+  color: #000;
+  font-size: 14px;
+}
+
+.our-latest .my-carousel .carousel-inner .my-card:hover {
+  border-color: #cbfe1c;
+}
+.our-latest .my-carousel .carousel-inner .my-card:hover::after {
+  opacity: 1;
+}
+.our-latest .my-carousel .carousel-inner .my-card:hover img {
+  transform: scale(1.07);
+}
+.our-latest .my-carousel .carousel-inner .my-card:hover .span {
+  transform: translatey(0);
+}
+.our-latest .my-carousel .carousel-inner .my-card:hover h3 {
+  transform: translatey(0);
+}
+
+.our-latest .my-carousel .carousel-btn-1 {
+  height: 100%;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  background: none;
+  filter: var(--bs-carousel-control-icon-filter);
+  border: 0;
+  opacity: 0.5;
+  border: 2px solid #364153;
+  border-radius: 100%;
+  transition: opacity 0.15s ease;
+}
+.our-latest .my-carousel .carousel-btn-1:hover {
+  border-color: #cbfe1c;
+  color: #cbfe1c;
+}
+
+.our-latest .my-carousel .carousel-btn-2 {
+  height: 100%;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  background: none;
+  filter: var(--bs-carousel-control-icon-filter);
+  border: 0;
+  opacity: 0.5;
+  border: 2px solid #364153;
+  border-radius: 100%;
+  transition: opacity 0.15s ease;
+}
+.our-latest .my-carousel .carousel-btn-2:hover {
+  border-color: #cbfe1c;
+  color: #cbfe1c;
+}
+.our-latest .my-carousel .carousel-btn-3 {
+  width: 100%;
+  padding: 20px 15px;
+  border: 3px solid #cbfe1c;
+  background-color: inherit;
+  color: #cbfe1c;
+  border-radius: 10px;
+  transition: all 0.3s;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+.our-latest .my-carousel .carousel-btn-3:hover {
+  background-color: #cbfe1c;
+  color: #000;
+}
+
+.interactive .head-our-latest .col-lemon::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #cbfe1c, #0b0e13);
+  position: absolute;
+  top: 28%;
+  transform: translateY(50%);
+
+  right: 38%;
+}
+
+.interactive .head-our-latest .col-lemon::before {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to left, #cbfe1c, #0b0e13);
+  position: absolute;
+  top: 28%;
+  transform: translateY(50%);
+
+  left: 38%;
+}
+
+.interactive .just-card .my-card {
+  background-color: #1a1a1a;
+
+  transition: all 0.2s;
+}
+
+.interactive .my-card::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  width: 30px;
+  height: 30px;
+
+  background: linear-gradient(to bottom right, #cbfe1c 50%, #0b0e13 50%);
+  opacity: 0;
+  transform: translate(10px, -10px);
+  transition: all 0.3s;
+}
+
+.interactive .my-card::after {
+  content: "";
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+
+  background: linear-gradient(to top left, #cbfe1c 50%, #0b0e13 50%);
+  opacity: 0;
+  transform: translate(-10px, 10px);
+  transition: all 0.3s;
+}
+.interactive .my-card:hover::before {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+.interactive .my-card:hover::after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.interactive .just-card .my-card:hover {
+  border: solid 2px #cbfe1c;
+}
+
+.interactive .just-card .my-card .rounded {
+  background-color: #1e2939;
+  color: #cbfe1c;
+  transition: all 0.2s;
+}
+.interactive .just-card .my-card:hover .rounded {
+  background-color: #cbfe1c;
+  color: #1e2939;
+}
+.interactive .just-card .my-card:hover .ol-lemon {
+  color: #1e2939;
+}
+
+.interactive .just-card .my-card h3 {
+  font-weight: bold;
+  font-size: 20px;
+  display: inline-block;
+}
+
+.card-animation .animation .cards {
+  overflow: hidden;
+  background: radial-gradient(circle at center, #cbfe1c 0%, #0b0e13 40%);
+}
+
+.interactive .card-animation::after {
+  content: "";
+  width: 40%;
+  height: 5px;
+  background: radial-gradient(circle at center, #cbfe1c 0%, #0b0e13 130%);
+  position: absolute;
+  top: 20px;
+  left: 30%;
+
+  margin: 0 auto;
+}
+
+.card-1 {
+  animation: scroll-left 3s linear infinite;
+}
+@keyframes scroll-left {
+  from {
+    transform: translateX(10%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.card-2 {
+  animation: scroll-right 3s linear infinite;
+}
+@keyframes scroll-right {
+  from {
+    transform: translateX(-10%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.members .card-imgs img {
+  filter: grayscale(100%);
+  transition: all 0.5s;
+}
+
+.members .card-imgs .bg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+  transform: translateY(0%);
+  transition: all 0.5s;
+}
+.members .card:hover img {
+  filter: grayscale(0);
+}
+.members .card:hover .bg {
+  transform: translateY(-100%);
+}
+.members .card-imgs .title .content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.members .card:hover .content .p1 {
+  color: #cbfe1c;
+}
+
+
+/* ============ Mobile (<= 767px) ============ */
+@media (max-width: 1000px) {
+  .header .header-card .leair-h1 {
+    font-size: 2.1rem;
+    margin-top: 3rem;
+  }
+  .header .leair .leair-butten button {
+    width: 100%;
+    padding: 1rem 1.25rem;
+  }
+  .header .leair .my-card-img img {
+    height: 15rem;
+  }
+  .card-bto-img {
+    width: 70%;
+    padding: 12px;
+    left: 1rem;
+  }
+
+  .our-latest .head-our-latest .col-lemon::after,
+  .interactive .head-our-latest .col-lemon::after {
+    right: 15%;
+    width: 50px;
+  }
+  .our-latest .head-our-latest .col-lemon::before,
+  .interactive .head-our-latest .col-lemon::before {
+    left: 15%;
+    width: 50px;
+  }
+
+  .card-animation .title {
+    flex: 0 0 25%;
+  }
+  .interactive .card-animation::after {
+    width: 70%;
+    left: 15%;
+  }
+
+  .members .card-imgs .title {
+    padding: 0.5rem ;
+  }
+  .members .card-imgs .content {
+    padding: 0.5rem ;
+  }
+  .members .card-imgs .content h4 {
+    font-size: 0.9rem;
+  }
+  .members .card-imgs .content p {
+    font-size: 0.7rem ;
+  }
+}
+
+
